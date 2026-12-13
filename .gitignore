@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Archives
+*.zip
+
+# Obsidian — per-machine UI state (open panes, cursor positions).
+# Shared vault settings (app.json, appearance.json, core-plugins.json, graph.json) stay tracked.
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Environment
+.env
+.env.local
+
+# Raw source materials (copyrighted or private files) — local only, index stays tracked
+docs/raw/*
+!docs/raw/_index.md
+
+# Claude Code personal settings
+.claude/settings.local.json
+
+# Python
+__pycache__/
